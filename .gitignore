@@ -1,0 +1,26 @@
+# Gradle
+.gradle/
+build/
+local.properties
+*.iml
+.idea/
+
+# Large files - use git LFS
+*.zip
+gradle-*/lib/kotlin-compiler-embeddable-*.jar
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build
+app/build/
+.buckconfig
+*.apk
+*.aab
